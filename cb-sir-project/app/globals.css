@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+.glass-panel {
+  @apply border-2 border-cyan-300/30 bg-white/10 backdrop-blur-xl;
+}
